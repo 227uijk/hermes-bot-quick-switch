@@ -1,0 +1,5 @@
+name: hermes-bot-quick-switch
+version: 0.1.0
+description: "Direct Cmd+1..9 (Ctrl+1..9 on Windows/Linux) bot switching for Hermes Desktop, bypassing pane tab hijacking."
+author: 227uijk
+kind: standalone
